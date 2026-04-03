@@ -1,0 +1,13 @@
+.container{
+  width: 60%;
+  margin: auto;
+  margin-top: 50px;
+  background-color: #f7f7f7;
+  padding: 40px;
+  border-radius: 10px;
+}
+.heading{
+  text-align: center;
+  color: #c79c39;
+  margin-bottom: 30px;
+}
